@@ -4,15 +4,16 @@
   <img alt="Ilya Anisimov — Java and Spring Boot backend developer" src="assets/header-light.svg" width="840">
 </picture>
 
-# From API to playback.
+# Backend development and automation
 
 I'm Ilya, a backend developer focused on **Java and Spring Boot**.
-I build APIs and explore the systems behind video processing and access control.
+I build APIs, Telegram bots and tools that automate recurring work.
 
 ## What I work on
 
 - Video upload, asynchronous processing and HLS playback.
 - Authentication, permissions and API contracts.
+- Scheduled data collection and Telegram notifications.
 - Documenting service boundaries, data models and failure scenarios.
 
 ## Core stack
@@ -20,9 +21,21 @@ I build APIs and explore the systems behind video processing and access control.
 **Java · Spring Boot · Spring Security · Spring Data JPA**  
 PostgreSQL · RabbitMQ · Docker Compose · Gradle
 
-Also used in my projects: TypeScript, NestJS, React and Keycloak.
+Also used in my projects: JavaScript, TypeScript, Node.js, Cloudflare Workers, NestJS, React and Keycloak.
 
 ## Selected projects
+
+### [Freelance Radar](https://github.com/ILyaAnisimovW/freelance-radar-runner)
+
+Telegram bot that collects public freelance listings, removes duplicates and sends new projects to a private chat. A Cloudflare Worker checks sources every five minutes, with a persistent delivery queue.
+
+**JavaScript / Cloudflare Workers / Durable Objects / Telegram Bot API**
+
+### [Решись · Flight Price Forecast](https://github.com/ILyaAnisimovW/reshis-flight-pricing)
+
+A student project that estimates passenger demand and potential ticket sales for five routes. The Spring Boot API calculates how demand changes with price and returns forecasts that the browser plots.
+
+**Java / Spring Boot / Spring Security / H2**
 
 ### [Video Service](https://github.com/ILyaAnisimovW/VideoService)
 
